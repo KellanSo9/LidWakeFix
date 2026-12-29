@@ -1,0 +1,4 @@
+build/
+MacKernelSDK/
+.DS_Store
+*.o
